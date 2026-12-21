@@ -19,7 +19,7 @@
   "devDependencies": {
     "@types/bun": "latest",
     "defuddle": "^0.18.1",
-    "typescript": "^5.5.0"
+    "typescript": "^7.1.2"
   },
   "license": "MIT"
 }
